@@ -1,1 +1,1 @@
-# Switch_VLA
+# Switch_dexVLA

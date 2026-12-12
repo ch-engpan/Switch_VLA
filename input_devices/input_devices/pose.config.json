@@ -1,0 +1,8 @@
+{
+    "finger base": {"index_base": 20, "index_flexure": 0, "middle_base": 20, "middle_flexure": 0, "ring_base": 20, "ring_flexure": 0, "pinky_base": 20, "pinky_flexure": 0, "thumb_base": 0, "thumb_base_orth": 0, "thumb_flexure": 0, "orthogonal": 0},
+    "finger flexure":{"index_base": 0, "index_flexure": 15, "middle_base": 0, "middle_flexure": 15, "ring_base": 0, "ring_flexure": 15, "pinky_base": 0, "pinky_flexure": 15, "thumb_base": 0, "thumb_base_orth": 0, "thumb_flexure": 0, "orthogonal": 0},
+    "thumb base": {"index_base": 0, "index_flexure": 0, "middle_base": 0, "middle_flexure": 0, "ring_base": 0, "ring_flexure": 0, "pinky_base": 0, "pinky_flexure": 0, "thumb_base": 15, "thumb_base_orth": 0, "thumb_flexure": 0, "orthogonal": 0},
+    "thumb base orth": {"index_base": 0, "index_flexure": 0, "middle_base": 0, "middle_flexure": 0, "ring_base": 0, "ring_flexure": 0, "pinky_base": 0, "pinky_flexure": 0, "thumb_base": 0, "thumb_base_orth": 15, "thumb_flexure": 0, "orthogonal": 0},
+    "thumb base flexure": {"index_base": 0, "index_flexure": 0, "middle_base": 0, "middle_flexure": 0, "ring_base": 0, "ring_flexure": 0, "pinky_base": 0, "pinky_flexure": 0, "thumb_base": 0, "thumb_base_orth": 0, "thumb_flexure": 15, "orthogonal": 0},
+    "abduction": {"index_base": 0, "index_flexure": 0, "middle_base": 0, "middle_flexure": 0, "ring_base": 0, "ring_flexure": 0, "pinky_base": 0, "pinky_flexure": 0, "thumb_base": 0, "thumb_base_orth": 0, "thumb_flexure": 0, "orthogonal": 10}
+}   

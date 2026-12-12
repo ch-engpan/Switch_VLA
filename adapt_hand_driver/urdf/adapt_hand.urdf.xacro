@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="adapt_hand" xmlns:xacro="http://ros.org/wiki/xacro">
+  
+  <!-- Import hand urdf -->
+  <xacro:include filename="$(find adapt_hand_driver)/urdf/adapt_hand.xacro" />
+
+  <link name="world"/>
+
+  <!-- Hand location -->
+  <joint name="hand_to_world" type="fixed">
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+    <parent link="world"/>
+    <child link="base_link"/>
+  </joint>
+
+
+</robot>

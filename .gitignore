@@ -1,0 +1,51 @@
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python packaging and ROS/colcon build output
+build/
+dist/
+install/
+log/
+*.egg-info/
+.eggs/
+
+# Test coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local experiment logs
+wandb/
+*.log
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.idea/
+
+# Local environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template

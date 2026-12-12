@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<robot name="hand_controller" xmlns:xacro="http://ros.org/wiki/xacro">
+  
+  
+  <!-- Uncomment this to show dynamixel!-->
+  <xacro:include filename="$(find dynamixel_block_description)/urdf/dynamixel_block.xacro" />
+  <xacro:include filename="$(find dynamixel_block_description)/urdf/dynamixel_block.ros2_control.xacro" />
+  <xacro:dynamixel_block_ros2_control name="dynamixel_block_ros2_control" />
+
+
+  <!-- Uncomment this to show hand!-->
+  <xacro:include filename="$(find hand_controller)/urdf/hand_controller.xacro" />
+
+  <link name="world"/>
+
+
+  <!-- Hand location: NO PANDA -->
+  <xacro:dynamixel_block parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </xacro:dynamixel_block>
+
+  <joint name="hand_to_world" type="fixed"
+  >
+    <origin xyz="0.0 0.0 0.1" rpy="0 0 0"/>
+    <parent link="world"/>
+    <child link="base_link"/>
+  </joint>
+
+  
+  <xacro:include filename="$(find hand_controller)/urdf/wrist.xacro" />
+
+
+  <!-- Hand location: YES PANDA -->
+  <!-- <xacro:dynamixel_block parent="panda_link8">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </xacro:dynamixel_block>
+
+  <joint name="hand_to_world" type="fixed">
+    <origin xyz="0.0 0.0 0.1" rpy="0 0 0"/>
+    <parent link="panda_link8"/>
+    <child link="base_link"/>
+  </joint> -->
+
+  <!--- If using panda -->
+  <!-- <xacro:include filename="$(find franka_description)/robots/panda_arm.xacro"/>
+  <xacro:panda_arm safety_distance="0.03" connected_to="world"/>   -->
+
+</robot>

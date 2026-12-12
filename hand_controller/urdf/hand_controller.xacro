@@ -1,0 +1,726 @@
+<?xml version="1.0" ?>
+<robot name="URDF_Hand" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find hand_controller)/urdf/hand_controller.materials.xacro" />
+<!-- <xacro:include filename="$(find hand_controller)/urdf/URDF_Hand.trans" /> -->
+<!-- <xacro:include filename="$(find hand_controller)/urdf/URDF_Hand.gazebo" /> -->
+
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.003288751249738391 0.013011527066072517 0.03738337298105757" rpy="0 0 0"/>
+    <mass value="0.2709349651816547"/>
+    <inertia ixx="0.000164" iyy="0.000244" izz="0.00012" ixy="-1.1e-05" iyz="-1.5e-05" ixz="6e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="hand_base"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Pinky_Base_1">
+  <inertial>
+    <origin xyz="-0.003719233797538267 -0.006252675774097473 0.0022227050256822672" rpy="0 0 0"/>
+    <mass value="0.008894398346319696"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.044117 -0.028231 -0.053229" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="finger_base"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.044117 -0.028231 -0.053229" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Thumb_base_1">
+  <inertial>
+    <origin xyz="-0.005945311777231673 0.005483178009965396 -0.010555569685205012" rpy="0 0 0"/>
+    <mass value="0.02220331765118904"/>
+    <inertia ixx="2e-06" iyy="3e-06" izz="2e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.018952 -0.003978 -0.029343" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="finger_base"/>
+  </visual>
+  <collision>
+    <origin xyz="0.018952 -0.003978 -0.029343" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Thumb_2dof_joint_1">
+  <inertial>
+    <origin xyz="-0.002722736951583607 -0.002867556609397068 -0.00721865927356153" rpy="0 0 0"/>
+    <mass value="0.04353433420750444"/>
+    <inertia ixx="2e-06" iyy="6e-06" izz="6e-06" ixy="1e-06" iyz="0.0" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.033209 -0.015982 -0.023965" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="2dof_joint"/>
+  </visual>
+  <collision>
+    <origin xyz="0.033209 -0.015982 -0.023965" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Proximal__3__1">
+  <inertial>
+    <origin xyz="-0.02100537304270618 0.0005222449030922865 -0.00385597954895368" rpy="0 0 0"/>
+    <mass value="0.043341763821444314"/>
+    <inertia ixx="2e-06" iyy="8e-06" izz="8e-06" ixy="1e-06" iyz="0.0" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.04184 -0.019488 -0.015657" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Proximal__3__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="proximal"/>
+  </visual>
+  <collision>
+    <origin xyz="0.04184 -0.019488 -0.015657" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Proximal__3__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Thumb_Middle_1">
+  <inertial>
+    <origin xyz="-0.015668648839016183 0.0014092611654200789 -0.0032543885495450067" rpy="0 0 0"/>
+    <mass value="0.027065453694440095"/>
+    <inertia ixx="1e-06" iyy="2e-06" izz="2e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.08596 -0.020155 -0.00677" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="middle"/>
+  </visual>
+  <collision>
+    <origin xyz="0.08596 -0.020155 -0.00677" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Thumb_Distal_1">
+  <inertial>
+    <origin xyz="-0.01308610088201817 0.0008377468251845981 -0.0014959196720310004" rpy="0 0 0"/>
+    <mass value="0.021617344825550864"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.117424 -0.020159 -0.000942" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="distal"/>
+  </visual>
+  <collision>
+    <origin xyz="0.117424 -0.020159 -0.000942" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Thumb_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Pinky_2dof_joint_1">
+  <inertial>
+    <origin xyz="0.0009655320334656312 -0.0031622447934823196 0.0033645054444247507" rpy="0 0 0"/>
+    <mass value="0.0074922865960129585"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.043044 -0.026536 -0.061571" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="2dof_joint"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.043044 -0.026536 -0.061571" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Pinky_Proximal_1">
+  <inertial>
+    <origin xyz="0.007928224810531917 0.0037922662169567987 0.013447870160109898" rpy="0 0 0"/>
+    <mass value="0.027065453694440127"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.047975 -0.024538 -0.06963" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="proximal"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.047975 -0.024538 -0.06963" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Pinky_Middle_1">
+  <inertial>
+    <origin xyz="0.003049648043641287 0.0020674062631529898 0.009478312147983448" rpy="0 0 0"/>
+    <mass value="0.013713333273135108"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.06287 -0.029569 -0.097501" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="middle"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.06287 -0.029569 -0.097501" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Pinky_Distal_1">
+  <inertial>
+    <origin xyz="0.005298840380862063 0.0026927869597987014 0.00873365447919175" rpy="0 0 0"/>
+    <mass value="0.016053961316673797"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.072179 -0.032713 -0.114921" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="distal"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.072179 -0.032713 -0.114921" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Pinky_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Middle_Base_1">
+  <inertial>
+    <origin xyz="-0.0054752523760345706 -0.005267308900903742 0.0003863268774852019" rpy="0 0 0"/>
+    <mass value="0.008894398346319696"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.003904 -0.024743 -0.069989" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="finger_base"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.003904 -0.024743 -0.069989" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Middle_2dof_joint_1">
+  <inertial>
+    <origin xyz="-0.0012928812418270944 -0.0028920634781157382 0.0034950149607132913" rpy="0 0 0"/>
+    <mass value="0.0074922865960129585"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.001107 -0.024171 -0.07693" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="2dof_joint"/>
+  </visual>
+  <collision>
+    <origin xyz="0.001107 -0.024171 -0.07693" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Middle_Proximal_1">
+  <inertial>
+    <origin xyz="0.0016405265696217298 0.0051391508891804084 0.021890886550512925" rpy="0 0 0"/>
+    <mass value="0.04153025081752053"/>
+    <inertia ixx="6e-06" iyy="6e-06" izz="1e-06" ixy="0.0" iyz="-1e-06" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.000818 -0.022273 -0.086393" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="proximal"/>
+  </visual>
+  <collision>
+    <origin xyz="0.000818 -0.022273 -0.086393" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Middle_Middle_1">
+  <inertial>
+    <origin xyz="-0.0001891646500946757 0.0037381199485429367 0.014599424051479987" rpy="0 0 0"/>
+    <mass value="0.024840100290889285"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.001263 -0.030007 -0.130675" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="middle"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.001263 -0.030007 -0.130675" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Middle_Distal_1">
+  <inertial>
+    <origin xyz="0.001234857391907982 0.0027124050575355607 0.010135249757715764" rpy="0 0 0"/>
+    <mass value="0.01605396131667379"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.00265 -0.035163 -0.160196" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="distal"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.00265 -0.035163 -0.160196" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Middle_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Index_Base_1">
+  <inertial>
+    <origin xyz="-0.005814202257893648 -0.004826149850101196 -0.0008765080070275155" rpy="0 0 0"/>
+    <mass value="0.008894398346319696"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.01948 -0.026281 -0.070969" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="finger_base"/>
+  </visual>
+  <collision>
+    <origin xyz="0.01948 -0.026281 -0.070969" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Index_2dof_joint_1">
+  <inertial>
+    <origin xyz="-0.0021496805371930897 -0.002869361545150724 0.003065776191806438" rpy="0 0 0"/>
+    <mass value="0.0074922865960129585"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.025764 -0.025929 -0.076799" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="2dof_joint"/>
+  </visual>
+  <collision>
+    <origin xyz="0.025764 -0.025929 -0.076799" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Index_Proximal_1">
+  <inertial>
+    <origin xyz="-0.0018373005009683675 0.004022885845007301 0.019557267408141177" rpy="0 0 0"/>
+    <mass value="0.03596686730864345"/>
+    <inertia ixx="4e-06" iyy="4e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.027446 -0.023773 -0.08606" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="proximal"/>
+  </visual>
+  <collision>
+    <origin xyz="0.027446 -0.023773 -0.08606" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Index_Middle_1">
+  <inertial>
+    <origin xyz="-0.0027314570329998733 0.003365716176826801 0.014434960913190464" rpy="0 0 0"/>
+    <mass value="0.024840100290889327"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.032733 -0.029468 -0.125298" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="middle"/>
+  </visual>
+  <collision>
+    <origin xyz="0.032733 -0.029468 -0.125298" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Index_Distal_1">
+  <inertial>
+    <origin xyz="-0.0005509005730350777 0.0023452471937337183 0.01028630726325061" rpy="0 0 0"/>
+    <mass value="0.01605396131667379"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.036699 -0.03374 -0.154726" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="distal"/>
+  </visual>
+  <collision>
+    <origin xyz="0.036699 -0.03374 -0.154726" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Index_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Ring_Base_1">
+  <inertial>
+    <origin xyz="0.005169923660080948 -0.005451309612666679 -0.001194121439483789" rpy="0 0 0"/>
+    <mass value="0.008894398346319696"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.014948 -0.025298 -0.0682" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="finger_base"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.014948 -0.025298 -0.0682" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Ring_2dof_joint_1">
+  <inertial>
+    <origin xyz="-0.00032209566698281067 -0.002944295370270255 0.0036718723820658716" rpy="0 0 0"/>
+    <mass value="0.0074922865960129585"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.021789 -0.024584 -0.073329" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="2dof_joint"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.021789 -0.024584 -0.073329" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_2dof_joint_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Ring_Proximal_1">
+  <inertial>
+    <origin xyz="0.005671866284529772 0.004814999503636078 0.01861943982287538" rpy="0 0 0"/>
+    <mass value="0.03596686730864345"/>
+    <inertia ixx="4e-06" iyy="4e-06" izz="1e-06" ixy="-0.0" iyz="-1e-06" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.02429 -0.022739 -0.082472" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="proximal"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.02429 -0.022739 -0.082472" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Proximal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Ring_Middle_1">
+  <inertial>
+    <origin xyz="0.0028882685948653786 0.003775918971523181 0.01430227581924573" rpy="0 0 0"/>
+    <mass value="0.024840100290889327"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.034542 -0.029846 -0.120477" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="middle"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.034542 -0.029846 -0.120477" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Middle_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Ring_Distal_1">
+  <inertial>
+    <origin xyz="0.003328160514197008 0.002811989717172912 0.009623979520976461" rpy="0 0 0"/>
+    <mass value="0.01605396131667379"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="0.0" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.042231 -0.035176 -0.148981" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="distal"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.042231 -0.035176 -0.148981" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find hand_controller)/meshes/Ring_Distal_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Pinky_Base" type="fixed">
+  <origin xyz="0.044117 0.028231 0.053229" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Pinky_Base_1"/>
+</joint>
+
+<joint name="Thumb_Base" type="fixed">
+  <origin xyz="-0.018952 0.003978 0.029343" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Thumb_base_1"/>
+</joint>
+
+<joint name="Thumb_CMC" type="continuous">
+  <origin xyz="-0.014257 0.012004 -0.005378" rpy="0 0 0"/>
+  <parent link="Thumb_base_1"/>
+  <child link="Thumb_2dof_joint_1"/>
+  <axis xyz="0.182125 0.000736 -0.983275"/>
+</joint>
+
+<joint name="Thumb_CMC_Orth" type="continuous">
+  <origin xyz="-0.008631 0.003506 -0.008308" rpy="0 0 0"/>
+  <parent link="Thumb_2dof_joint_1"/>
+  <child link="Proximal__3__1"/>
+  <axis xyz="-0.0 -1.0 -0.000749"/>
+</joint>
+
+<joint name="Thumb_MCP" type="continuous">
+  <origin xyz="-0.04412 0.000667 -0.008887" rpy="0 0 0"/>
+  <parent link="Proximal__3__1"/>
+  <child link="Thumb_Middle_1"/>
+  <axis xyz="-0.168863 -0.375289 0.911396"/>
+</joint>
+
+<joint name="Thumb_IP" type="continuous">
+  <origin xyz="-0.031464 4e-06 -0.005828" rpy="0 0 0"/>
+  <parent link="Thumb_Middle_1"/>
+  <child link="Thumb_Distal_1"/>
+  <axis xyz="-0.168863 -0.375289 0.911396"/>
+</joint>
+
+<joint name="Pinky_MCP_Orth" type="continuous">
+  <origin xyz="-0.001073 -0.001695 0.008342" rpy="0 0 0"/>
+  <parent link="Pinky_Base_1"/>
+  <child link="Pinky_2dof_joint_1"/>
+  <axis xyz="-0.211896 0.975272 -0.062803"/>
+</joint>
+
+<joint name="Pinky_MCP" type="continuous">
+  <origin xyz="0.004931 -0.001998 0.008059" rpy="0 0 0"/>
+  <parent link="Pinky_2dof_joint_1"/>
+  <child link="Pinky_Proximal_1"/>
+  <axis xyz="0.859324 0.155326 -0.487274"/>
+</joint>
+
+<joint name="Pinky_PIP" type="continuous">
+  <origin xyz="0.014895 0.005031 0.027871" rpy="0 0 0"/>
+  <parent link="Pinky_Proximal_1"/>
+  <child link="Pinky_Middle_1"/>
+  <axis xyz="0.859324 0.155326 -0.487274"/>
+</joint>
+
+<joint name="Pinky_DIP" type="continuous">
+  <origin xyz="0.009309 0.003144 0.01742" rpy="0 0 0"/>
+  <parent link="Pinky_Middle_1"/>
+  <child link="Pinky_Distal_1"/>
+  <axis xyz="0.859324 0.155326 -0.487274"/>
+</joint>
+
+<joint name="Middle_Base" type="fixed">
+  <origin xyz="0.003904 0.024743 0.069989" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Middle_Base_1"/>
+</joint>
+
+<joint name="Middle_MCP_Orth" type="continuous">
+  <origin xyz="-0.005011 -0.000572 0.006941" rpy="0 0 0"/>
+  <parent link="Middle_Base_1"/>
+  <child link="Middle_2dof_joint_1"/>
+  <axis xyz="0.036359 0.984147 -0.17359"/>
+</joint>
+
+<joint name="Middle_MCP" type="continuous">
+  <origin xyz="0.000289 -0.001898 0.009463" rpy="0 0 0"/>
+  <parent link="Middle_2dof_joint_1"/>
+  <child link="Middle_Proximal_1"/>
+  <axis xyz="0.998268 -0.043806 -0.039264"/>
+</joint>
+
+<joint name="Middle_PIP" type="continuous">
+  <origin xyz="0.002081 0.007734 0.044282" rpy="0 0 0"/>
+  <parent link="Middle_Proximal_1"/>
+  <child link="Middle_Middle_1"/>
+  <axis xyz="0.998268 -0.043806 -0.039264"/>
+</joint>
+
+<joint name="Middle_DIP" type="continuous">
+  <origin xyz="0.001387 0.005156 0.029521" rpy="0 0 0"/>
+  <parent link="Middle_Middle_1"/>
+  <child link="Middle_Distal_1"/>
+  <axis xyz="0.998268 -0.043806 -0.039264"/>
+</joint>
+
+<joint name="Index_Base" type="fixed">
+  <origin xyz="-0.01948 0.026281 0.070969" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Index_Base_1"/>
+</joint>
+
+<joint name="Index_MCP_Orth" type="continuous">
+  <origin xyz="-0.006284 -0.000352 0.00583" rpy="0 0 0"/>
+  <parent link="Index_Base_1"/>
+  <child link="Index_2dof_joint_1"/>
+  <axis xyz="0.140517 0.982327 -0.12365"/>
+</joint>
+
+<joint name="Index_MCP" type="continuous">
+  <origin xyz="-0.001682 -0.002156 0.009261" rpy="0 0 0"/>
+  <parent link="Index_2dof_joint_1"/>
+  <child link="Index_Proximal_1"/>
+  <axis xyz="0.981214 -0.121495 0.149859"/>
+</joint>
+
+<joint name="Index_PIP" type="continuous">
+  <origin xyz="-0.005287 0.005695 0.039238" rpy="0 0 0"/>
+  <parent link="Index_Proximal_1"/>
+  <child link="Index_Middle_1"/>
+  <axis xyz="0.981214 -0.121495 0.149859"/>
+</joint>
+
+<joint name="Index_DIP" type="continuous">
+  <origin xyz="-0.003966 0.004272 0.029428" rpy="0 0 0"/>
+  <parent link="Index_Middle_1"/>
+  <child link="Index_Distal_1"/>
+  <axis xyz="0.981214 -0.121495 0.149859"/>
+</joint>
+
+<joint name="Ring_Base" type="fixed">
+  <origin xyz="0.014948 0.025298 0.0682" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Ring_Base_1"/>
+</joint>
+
+<joint name="Ring_MCP_Orth" type="continuous">
+  <origin xyz="0.006841 -0.000714 0.005129" rpy="0 0 0"/>
+  <parent link="Ring_Base_1"/>
+  <child link="Ring_2dof_joint_1"/>
+  <axis xyz="-0.055584 0.984043 -0.169027"/>
+</joint>
+
+<joint name="Ring_MCP" type="continuous">
+  <origin xyz="0.002501 -0.001845 0.009143" rpy="0 0 0"/>
+  <parent link="Ring_2dof_joint_1"/>
+  <child link="Ring_Proximal_1"/>
+  <axis xyz="0.964998 0.00949 -0.262087"/>
+</joint>
+
+<joint name="Ring_PIP" type="continuous">
+  <origin xyz="0.010252 0.007107 0.038005" rpy="0 0 0"/>
+  <parent link="Ring_Proximal_1"/>
+  <child link="Ring_Middle_1"/>
+  <axis xyz="0.964998 0.00949 -0.262087"/>
+</joint>
+
+<joint name="Ring_DIP" type="continuous">
+  <origin xyz="0.007689 0.00533 0.028504" rpy="0 0 0"/>
+  <parent link="Ring_Middle_1"/>
+  <child link="Ring_Distal_1"/>
+  <axis xyz="0.964998 0.00949 -0.262087"/>
+</joint>
+
+
+</robot>

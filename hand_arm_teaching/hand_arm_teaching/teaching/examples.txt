@@ -1,0 +1,36 @@
+1. How to add offset and extra stiffness in the trajectory .json file
+{
+    "type":"arm setting",
+    "offset":[0, 0, 0, 0, 0, 0],
+    "stiffness":[1000.0, 1000.0, 1000.0, 30.0, 30.0, 30.0, 0.0]
+},
+
+
+2. How to add extra MCP in the trajectory .json file
+{
+    "command number": 6,
+    "type": "hand",
+    "csv_name": "table2_3",
+    "reverse": false,
+    "extra torque": [2, 1, 1, 2, 0]
+},
+
+
+3. How to add extra MCP *Only at the end* in the trajectory .json file
+{
+    "command number": 6,
+    "type": "hand",
+    "csv_name": "table2_3",
+    "reverse": false,
+    "torque at end": [2, 1, 1, 2, 0]
+},
+
+
+3. How to add hand velocity in the trajectory .json file
+{
+    "command number": 6,
+    "type": "hand",
+    "csv_name": "table2_3",
+    "reverse": false,
+    "velocity": 9
+},

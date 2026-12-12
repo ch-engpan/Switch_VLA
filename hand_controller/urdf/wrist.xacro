@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<robot name="URDF_Wrist" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<!-- Import Rviz colors -->
+<xacro:include filename="$(find hand_controller)/urdf/wrist.materials.xacro" />
+
+  <link name="Right_gearf_1">
+    <inertial>
+      <origin xyz="0.004410067082108445 4.6258360267281695e-09 -5.140073547349466e-09" rpy="0 0 0"/>
+      <mass value="0.04625089544706178"/>
+      <inertia ixx="4e-06" iyy="2e-06" izz="2e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0221 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Right_gearf_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="wrist_color"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0221 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Right_gearf_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Left_gear_1">
+    <inertial>
+      <origin xyz="-0.004410067082108435 -4.625836144689366e-09 -5.140073547349466e-09" rpy="0 0 0"/>
+      <mass value="0.0462508954470618"/>
+      <inertia ixx="4e-06" iyy="2e-06" izz="2e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.0221 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Left_gear_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="wrist_color"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.0221 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Left_gear_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Middle_part_1">
+    <inertial>
+      <origin xyz="0.011099510783179754 -8.171241461241152e-14 -1.5599405975286196e-08" rpy="0 0 0"/>
+      <mass value="0.08758808225109349"/>
+      <inertia ixx="1e-05" iyy="7e-06" izz="1e-05" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0111 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Middle_part_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="wrist_color"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0111 0.025 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Middle_part_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="Top_bevel_1">
+    <inertial>
+      <origin xyz="-4.948179500406428e-07 0.0018700615542122483 0.00851381794038987" rpy="0 0 0"/>
+      <mass value="0.043338757611267896"/>
+      <inertia ixx="8e-06" iyy="1e-05" izz="2e-06" ixy="0.0" iyz="-1e-06" ixz="-0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0 0.01 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Top_bevel_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="wrist_color"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.01 -0.085" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find dynamixel_block_description)/meshes/Top_bevel_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+
+  <joint name="right_gear" type="continuous">
+    <origin xyz="-0.0221 -0.025 0.085" rpy="0 0 0"/>
+    <parent link="dynamixel_block"/>
+    <child link="Right_gearf_1"/>
+    <axis xyz="1.0 0.0 0.0"/>
+  </joint>
+
+  <joint name="left_gear" type="continuous">
+    <origin xyz="0.0221 -0.025 0.085" rpy="0 0 0"/>
+    <parent link="dynamixel_block"/>
+    <child link="Left_gear_1"/>
+    <axis xyz="1.0 -0.0 -0.0"/>
+  </joint>
+
+  <joint name="middle_block" type="continuous">
+    <origin xyz="-0.0111 -0.025 0.085" rpy="0 0 0"/>
+    <parent link="dynamixel_block"/>
+    <child link="Middle_part_1"/>
+    <axis xyz="1.0 0.0 -0.0"/>
+  </joint>
+
+  <joint name="central_gear" type="continuous">
+    <origin xyz="0.0111 0.015 0.0" rpy="0 0 0"/>
+    <parent link="Middle_part_1"/>
+    <child link="Top_bevel_1"/>
+    <axis xyz="-0.0 1.0 0.0"/>
+  </joint>
+
+
+</robot>

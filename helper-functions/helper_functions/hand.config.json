@@ -1,0 +1,75 @@
+{
+    "index": {
+        "tendon_lever":6, 
+        "length_wo_tendon":4,
+        "joint_length":7,
+        "stiffness_ratio":{"PIP":1, "DIP":1},
+        "radius": {"pin": 6},
+        "joint_name":{"pin":"Index_MCP", "flex":["Index_PIP", "Index_DIP"]},
+        "tendon limit": {
+            "index_base": [0, 25],
+            "index_flexure": [0, 23]
+        }
+    },
+
+    "middle": {
+        "tendon_lever":6, 
+        "length_wo_tendon":4,
+        "joint_length":7,
+        "stiffness_ratio":{"PIP":1, "DIP":1},
+        "radius": {"pin": 6},
+        "joint_name":{"pin":"Middle_MCP", "flex":["Middle_PIP", "Middle_DIP"]},
+        "tendon limit": {
+            "middle_base": [0, 25],
+            "middle_flexure": [0, 23]
+        }
+    },
+
+    "ring": {
+        "tendon_lever":6, 
+        "length_wo_tendon":4,
+        "joint_length":7,
+        "stiffness_ratio":{"PIP":1, "DIP":1},
+        "radius": {"pin": 6},
+        "joint_name":{"pin":"Ring_MCP", "flex":["Ring_PIP", "Ring_DIP"]},
+        "tendon limit": {
+            "ring_base": [0, 25],
+            "ring_flexure": [0, 23]
+        }
+    },
+
+    "pinky": {
+        "tendon_lever":6, 
+        "length_wo_tendon":4,
+        "joint_length":7,
+        "stiffness_ratio":{"PIP":1, "DIP":1},
+        "radius": {"pin": 6},
+        "joint_name":{"pin":"Pinky_MCP", "flex":["Pinky_PIP", "Pinky_DIP"]},
+        "tendon limit": {
+            "pinky_base": [0, 25],
+            "pinky_flexure": [0, 23]
+        }
+    },
+
+    "thumb": {
+        "tendon_lever":6, 
+        "length_wo_tendon":4,
+        "joint_length":7,
+        "stiffness_ratio":{"MCP":1, "IP":1},
+        "radius": {"orth": 6, "pin": 7.5},
+        "joint_name":{"orth": "Thumb_CMC_Orth", "pin":"Thumb_CMC", "flex":["Thumb_MCP", "Thumb_IP"]},
+        "tendon limit": {
+            "thumb_base": [0, 25],
+            "thumb_base_orth": [0, 6.5],
+            "thumb_flexure": [0, 23]
+        }
+    },
+
+    "orthogonal": {
+        "motion_ratio":{"Index":1, "Ring":-1, "Pinky":-1.5},
+        "joint_name":["Index_MCP_Orth","Middle_MCP_Orth", "Ring_MCP_Orth", "Pinky_MCP_Orth"],
+        "tendon limit": {
+            "orthogonal": [0, 8]
+        }
+    }
+}
