@@ -1,0 +1,8 @@
+10,no,sv,f0i,sv,sv,sv,f0i,sv,sv,x,x,x,x,x,x
+10,yes,sv,sv,sv,f3i,sv,sv,sv,sv,x,x,x,x,x,x
+30,no,f4i,f5v,sv,f4v,sv,f4v,f0i,f2v,x,x,x,x,x,x
+30,yes,sv,sv,f4v,sv,f3i,sv,sv,sv,x,x,x,x,x,x
+50,no,sv,f4v,f0v,f0v,f0i,f0i,f0i,f0i,x,x,x,x,x,x
+50,yes,sv,f4v,f4v,sv,sv,sv,sv,sv,x,x,x,x,x,x
+100,no,f0i,f2v,f0i,f0i,f4i,f0i,f5v,f4i,x,x,x,x,x,x
+100,yes,si,sv,sv,f2v,sv,f3i,sv,f0i,x,x,x,x,x,x

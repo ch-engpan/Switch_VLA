@@ -1,0 +1,81 @@
+policy,task,stage_1_score,stage_2_score
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0.5
+multi_30ep,Bottle-open,0,0
+multi_30ep,Bottle-open,0,0.5
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0.5,0
+multi_30ep,Bottle rot,0.5,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_30ep,Bottle rot,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,1
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0
+multi_45ep,Bottle-open,0,0.5
+multi_45ep,Bottle rot,0.5,0
+multi_45ep,Bottle rot,0.5,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,1,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,0,0
+multi_45ep,Bottle rot,0.5,0
+single_30ep,Bottle-open,0,0.5
+single_30ep,Bottle-open,0,1
+single_30ep,Bottle-open,0,0
+single_30ep,Bottle-open,1,0
+single_30ep,Bottle-open,1,0
+single_30ep,Bottle-open,1,0
+single_30ep,Bottle-open,0,0.5
+single_30ep,Bottle-open,1,1
+single_30ep,Bottle-open,0,0
+single_30ep,Bottle-open,1,1
+single_30ep,Bottle rot,0,0
+single_30ep,Bottle rot,1,0
+single_30ep,Bottle rot,0,0
+single_30ep,Bottle rot,1,0
+single_30ep,Bottle rot,0,0
+single_30ep,Bottle rot,0,0
+single_30ep,Bottle rot,0,0
+single_30ep,Bottle rot,1,0
+single_30ep,Bottle rot,1,0
+single_30ep,Bottle rot,1,0
+Switching-based,Bottle-open,0,1
+Switching-based,Bottle-open,1,0
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle-open,0,1
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle-open,1,0
+Switching-based,Bottle-open,1,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,0,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,0,0
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,1,1
+Switching-based,Bottle rot,0,1

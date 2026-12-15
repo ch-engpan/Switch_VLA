@@ -1,0 +1,11 @@
+object,method,plate,run_1,run_2,run_3,run_4,run_5
+Pepper,VLA Only,Purple,0.25,0.5,0.25,0.25,1
+Pepper,VLA Only,Yellow,0.5,0.5,0.25,0.25,0.5
+Pepper,VLA+Diff,Purple,1,1,0.75,1,0.75
+Pepper,VLA+Diff,Yellow,0.75,1,0.75,0.75,0.75
+Tape,VLA Only,Purple,0.25,0.25,0.25,0,0.25
+Tape,VLA Only,Yellow,0.25,0,0.25,0.5,0.25
+Tape,VLA+Diff,Purple,1,0.75,0.75,1,0.75
+Tape,VLA+Diff,Yellow,1,0.5,0.75,0.75,0.75
+Paper,VLA+Diff,Purple,1,0.75,1,1,0.75
+Paper,VLA+Diff,Yellow,0.5,1,0.25,0.75,1
